@@ -1,0 +1,15 @@
+========================================== 
+BACKUP FILE TERTENTU - Mon 12/21/2026 15:18:51.08 
+Tujuan : C:\Users\ASUS\OneDrive\Desktop\Recovery_Data\Backup_Tertentu_2026-21-12_15-18-51 
+Total file ditemukan : 10 
+------------------------------------------ 
+catatan.pdf | ukuran 18/18 byte | SHA256 9dfd358574e4b841 | VALID 
+dokumenA.pdf | ukuran 17/17 byte | SHA256 010fa5224d43e4eb | VALID 
+laporanA.docx | ukuran 18/18 byte | SHA256 067126ce6e24c02b | VALID 
+laporanA.docx | ukuran 18/18 byte | SHA256 067126ce6e24c02b | VALID 
+dokumenB.pdf | ukuran 17/17 byte | SHA256 010fa5224d43e4eb | VALID 
+laporanB.docx | ukuran 18/18 byte | SHA256 067126ce6e24c02b | VALID 
+laporanB.docx | ukuran 18/18 byte | SHA256 067126ce6e24c02b | VALID 
+dokumenC.pdf | ukuran 17/17 byte | SHA256 010fa5224d43e4eb | VALID 
+laporanC.docx | ukuran 18/18 byte | SHA256 067126ce6e24c02b | VALID 
+laporanC.docx | ukuran 18/18 byte | SHA256 067126ce6e24c02b | VALID 

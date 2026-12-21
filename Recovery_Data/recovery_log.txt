@@ -1,0 +1,33 @@
+========================================== 
+RECOVERY LOG 
+Mulai   : Mon 12/21/2026 15:18:47.01 
+Sumber  : C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive 
+Tujuan  : C:\Users\ASUS\OneDrive\Desktop\Recovery_Data\Recovery_2026-21-12_15-18-47 
+------------------------------------------ 
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\catatan.pdf
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\fileUtama.txt
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\SubfolderA\aplikasiA.bat
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\SubfolderA\catatanA.txt
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\SubfolderA\dataA.csv
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\SubfolderA\dokumenA.pdf
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\SubfolderA\laporanA.docx
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\SubfolderB\aplikasiB.bat
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\SubfolderB\catatanB.txt
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\SubfolderB\dataB.csv
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\SubfolderB\dokumenB.pdf
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\SubfolderB\laporanB.docx
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\SubfolderC\aplikasiC.bat
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\SubfolderC\catatanC.txt
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\SubfolderC\dataC.csv
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\SubfolderC\dokumenC.pdf
+C:\Users\ASUS\OneDrive\Desktop\Simulasi_Drive\SubfolderC\laporanC.docx
+17 File(s) copied
+------------------------------------------ 
+Verifikasi  : LENGKAP - jumlah file dan ukuran sama 
+Sumber      : 17 file, 300 byte 
+Hasil       : 17 file, 300 byte 
+Selesai     : Mon 12/21/2026 15:18:47.69 
+Status      : BERHASIL 
+Total waktu : 0,54 detik 
+========================================== 
+ 
